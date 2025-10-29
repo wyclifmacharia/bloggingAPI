@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090803566397",
+    "project_id": "firebassdemo-2e6ff",
+    "storage_bucket": "firebassdemo-2e6ff.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090803566397:android:880d87a025ceba5e2d6754",
+        "android_client_info": {
+          "package_name": "com.example.firebass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMoqeYD23aE0eIIBFFz-0tS3aq8y68-9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
